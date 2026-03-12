@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Not Defteri
+Comment=Pardus Not Alma Uygulaması
+Exec=python3 /home/acer/Desktop/not_alma_proje/not.py
+Icon=/home/acer/Desktop/not_alma_proje/notkapak2.png
+Terminal=false
+Categories=Office;Utility;
